@@ -221,3 +221,66 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# WeIntern AI Internship - Custom Rules
+# ==========================================
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code local workspace settings
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+~$*
+
+# ==========================================
+# Machine Learning and AI
+# ==========================================
+
+# Neural Network raw dataset
+/Week-01/Task-01-Neural-Network/data/*
+
+# Preserve dataset folder and documentation
+!/Week-01/Task-01-Neural-Network/data/.gitkeep
+!/Week-01/Task-01-Neural-Network/data/README.md
+
+# Generated model parameters
+/Week-01/Task-01-Neural-Network/outputs/*.npy
+/Week-01/Task-01-Neural-Network/outputs/*.npz
+
+# Local model checkpoints
+checkpoints/
+
+# Local experiment tracking
+mlruns/
+wandb/
+
+# ==========================================
+# Confidential internship material
+# ==========================================
+
+private/
+confidential/
