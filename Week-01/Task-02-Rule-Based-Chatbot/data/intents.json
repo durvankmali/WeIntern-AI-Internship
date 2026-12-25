@@ -1,0 +1,71 @@
+{
+  "intents": [
+    {
+      "tag": "eligibility",
+      "keywords": ["eligible", "eligibility", "cgpa", "cutoff", "backlog", "backlogs"],
+      "patterns": ["\\bcan i (apply|sit|register) for (the )?(placements?|drive)\\b"],
+      "responses": [
+        "For this sample drive, you need a CGPA of at least 6.5 and no active backlogs.",
+        "The sample drive is open to students with 6.5 CGPA or above and no active backlogs."
+      ]
+    },
+    {
+      "tag": "resume",
+      "keywords": ["resume", "cv", "resumes"],
+      "patterns": ["\\bcurriculum vitae\\b"],
+      "responses": [
+        "Include your contact details, education, skills and projects. For each project, mention what you built and which tools you used.",
+        "Start with your education and skills, then describe one or two projects. Add internship experience if you have any, and check that your project links work."
+      ]
+    },
+    {
+      "tag": "interview",
+      "keywords": ["interview", "interviews"],
+      "patterns": ["\\b(technical|hr) rounds?\\b"],
+      "responses": [
+        "Practise a short introduction and explain one project in your own words. Be ready to discuss a problem you solved.",
+        "Review the skills on your CV. For a mock interview, ask a friend to pick a project and question you about your choices."
+      ]
+    },
+    {
+      "tag": "recruitment",
+      "keywords": ["recruitment", "aptitude", "shortlisting"],
+      "patterns": ["\\b(placement|selection|hiring) (process|steps|rounds|stages)\\b", "\\bhow many rounds\\b"],
+      "responses": [
+        "In our sample drive, you register first. Shortlisted students take an aptitude test, followed by a technical interview and an HR round.",
+        "The sample selection process starts with registration and shortlisting. Next come the aptitude test, technical interview and HR round."
+      ]
+    },
+    {
+      "tag": "greeting",
+      "keywords": ["hi", "hello", "hey"],
+      "patterns": ["\\bgood (morning|afternoon|evening)\\b"],
+      "responses": [
+        "Hi! I'm CampusConnect. Type help to see the placement topics.",
+        "Hello! What would you like to know about placements? Type help for options."
+      ]
+    },
+    {
+      "tag": "help",
+      "keywords": [],
+      "patterns": ["^(help|menu|topics|what can you do|show topics)$"],
+      "responses": [
+        "Ask about eligibility, resume tips, interview preparation or the recruitment process. Type exit to quit.",
+        "I cover eligibility, resumes, interviews and recruitment. Try 'How many rounds are there?' or type exit to quit."
+      ]
+    },
+    {
+      "tag": "farewell",
+      "keywords": [],
+      "patterns": ["^(bye|goodbye|good bye|see you|exit|quit)$"],
+      "responses": [
+        "Bye! Good luck with your placements.",
+        "All the best for your placement drive. Goodbye!"
+      ]
+    }
+  ],
+  "fallback": [
+    "I didn't understand that. Could you rephrase it or type help?",
+    "I'm not sure about that one. Type help to see the topics I cover."
+  ]
+}
