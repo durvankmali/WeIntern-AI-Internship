@@ -37,7 +37,9 @@ intelligence through hands-on implementation.
 
 | Week | Topic | Tasks | Completed | Status |
 |---|---|:---:|:---:|---|
-| [Week 01](./Week-01/) | Foundations of Artificial Intelligence | 3 | 2/3 | 🟡 In Progress |
+| [Week 01](./Week-01/) | Foundations of Artificial Intelligence | 3 | 3/3 (100%) | 🟢 Completed |
+
+All **77 automated tests** passed across the three Week 01 projects.
 
 ## Project Index
 
@@ -47,11 +49,15 @@ intelligence through hands-on implementation.
 |:---:|---|---|---|
 | 01 | [Neural Network from Scratch](./Week-01/Task-01-Neural-Network/) | Deep Learning, Backpropagation, Gradient Descent | 🟢 Completed |
 | 02 | [CampusConnect — Rule-Based Chatbot](./Week-01/Task-02-Rule-Based-Chatbot/) | NLP, Regex, Intent Recognition | 🟢 Completed |
-| 03 | [AI-Based Tic-Tac-Toe](./Week-01/Task-03-AI-Tic-Tac-Toe/) | Minimax, Recursion, Game Trees | ⚪ Not Started |
+| 03 | [AI-Based Tic-Tac-Toe](./Week-01/Task-03-AI-Tic-Tac-Toe/) | Minimax, Recursion, Game Trees | 🟢 Completed |
 
 **Task 01 results:** 96.62% MNIST test accuracy · 23 automated tests passed · [Project report](./Week-01/Task-01-Neural-Network/reports/Task-01-Neural-Network-Report.pdf)
 
 **Task 02 results:** 4 placement topics · 12 manual checks passed · [22 automated tests passed](./Week-01/Task-02-Rule-Based-Chatbot/outputs/test_results.txt) · [Sample conversations](./Week-01/Task-02-Rule-Based-Chatbot/outputs/sample_conversations.txt) · [Project report](./Week-01/Task-02-Rule-Based-Chatbot/reports/Task-02-Rule-Based-Chatbot-Report.pdf)
+
+**Task 03 results:** [32 automated tests passed](./Week-01/Task-03-AI-Tic-Tac-Toe/outputs/test_results.txt) · [AI verification](./Week-01/Task-03-AI-Tic-Tac-Toe/outputs/ai_verification.txt) · [Gameplay screenshots](./Week-01/Task-03-AI-Tic-Tac-Toe/outputs/screenshots/) · [Project report](./Week-01/Task-03-AI-Tic-Tac-Toe/reports/Task-03-AI-Tic-Tac-Toe-Report.pdf)
+
+With the human playing X first, the verifier explored all 569 possible game sequences against the implemented Minimax strategy. The AI won 386 games, drew 183 and lost none.
 
 ## Technical Stack
 
@@ -144,12 +150,27 @@ Navigate to the required project directory and run:
 python -m pip install -r requirements.txt
 ```
 
-Refer to the individual project README for dataset instructions,
-dependencies and execution steps as they become available.
+Each project README explains how to run the code, prepare any required data and check the results. Tasks 02 and 03 use only the Python standard library.
+
+### Run AI-Based Tic-Tac-Toe
+
+From the repository root, run these commands in PowerShell with a Python installation that includes Tkinter.
+
+```powershell
+Set-Location .\Week-01\Task-03-AI-Tic-Tac-Toe
+python -m src.main
+```
+
+Close the game window, then run the tests and verify the AI strategy from the same directory.
+
+```powershell
+python -m unittest discover -s tests -p "test_*.py" -v
+python verify_ai.py
+```
 
 ## Documentation
 
-Each completed project will include:
+Each completed project includes the following materials.
 
 - Problem statement and objectives
 - Technical implementation
@@ -173,7 +194,7 @@ Each completed project will include:
 
 **Durvank Mali**
 
-MCA — Data Science  
+MCA — Data Science<br>
 Artificial Intelligence Intern at WeIntern
 
 [![GitHub](https://img.shields.io/badge/GitHub-durvankmali-181717?style=flat-square&logo=github)](https://github.com/durvankmali)
