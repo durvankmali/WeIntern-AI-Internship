@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange)
-![Status](https://img.shields.io/badge/Status-Testing-blue)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 ## Overview
 
@@ -156,7 +156,7 @@ These three error patterns account for 46 of the 338 mistakes (13.61%).
 | [src/evaluation.py](./src/evaluation.py) | Test predictions, classification metrics and plots |
 | [outputs/](./outputs/) | Six figures and four CSV files |
 | [tests/](./tests/) | Automated checks for all five modules |
-| [reports/](./reports/) | Project report directory |
+| [reports/](./reports/) | Final report in PDF and editable Word formats |
 | [requirements.txt](./requirements.txt) | NumPy and Matplotlib versions |
 
 ## Getting Started
@@ -202,7 +202,7 @@ The gradient check compares all 26 analytical gradients of a smaller 3–4–2 n
 
 The evaluation covers centered grayscale MNIST images. Performance on photographs, off-center digits and handwriting from other sources remains unmeasured. A useful next experiment would measure how small shifts affect validation accuracy and investigate whether translation augmentation reduces errors on handwritten nines.
 
-## Implementation Progress
+## Completed Work
 
 - [x] Dataset acquisition and exploratory visualization
 - [x] Data preprocessing and reproducible validation split
@@ -213,7 +213,7 @@ The evaluation covers centered grayscale MNIST images. Performance on photograph
 - [x] Result visualization and error analysis
 - [x] Automated testing and numerical gradient verification
 - [x] Executable notebook and dataset documentation
-- [ ] Final project report
+- [x] Final project report
 
 ## Project Resources
 
@@ -221,7 +221,8 @@ The evaluation covers centered grayscale MNIST images. Performance on photograph
 - [Source Code](./src/)
 - [Outputs](./outputs/)
 - [Tests](./tests/)
-- [Project Report](./reports/) — in preparation
+- [Project Report (PDF)](./reports/Task-01-Neural-Network-Report.pdf)
+- [Editable Project Report (Word)](./reports/Task-01-Neural-Network-Report.docx)
 
 ## Author
 
