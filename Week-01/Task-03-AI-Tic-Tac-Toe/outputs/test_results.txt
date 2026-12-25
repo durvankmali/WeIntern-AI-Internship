@@ -1,0 +1,37 @@
+﻿test_all_winning_lines (test_game_logic.TestGameLogic.test_all_winning_lines) ... ok
+test_available_moves (test_game_logic.TestGameLogic.test_available_moves) ... ok
+test_draw (test_game_logic.TestGameLogic.test_draw) ... ok
+test_invalid_position_types (test_game_logic.TestGameLogic.test_invalid_position_types) ... ok
+test_invalid_symbol (test_game_logic.TestGameLogic.test_invalid_symbol) ... ok
+test_last_move_wins_instead_of_draw (test_game_logic.TestGameLogic.test_last_move_wins_instead_of_draw) ... ok
+test_new_board (test_game_logic.TestGameLogic.test_new_board) ... ok
+test_new_boards_are_independent (test_game_logic.TestGameLogic.test_new_boards_are_independent) ... ok
+test_no_moves_after_win (test_game_logic.TestGameLogic.test_no_moves_after_win) ... ok
+test_o_wins (test_game_logic.TestGameLogic.test_o_wins) ... ok
+test_occupied_cell (test_game_logic.TestGameLogic.test_occupied_cell) ... ok
+test_out_of_range_positions (test_game_logic.TestGameLogic.test_out_of_range_positions) ... ok
+test_same_player_cannot_move_twice (test_game_logic.TestGameLogic.test_same_player_cannot_move_twice) ... ok
+test_unfinished_game (test_game_logic.TestGameLogic.test_unfinished_game) ... ok
+test_valid_moves (test_game_logic.TestGameLogic.test_valid_moves) ... ok
+test_x_starts (test_game_logic.TestGameLogic.test_x_starts) ... ok
+test_ai_win_score (test_minimax.TestMinimax.test_ai_win_score) ... ok
+test_best_move_leaves_board_unchanged (test_minimax.TestMinimax.test_best_move_leaves_board_unchanged) ... ok
+test_block_human_win (test_minimax.TestMinimax.test_block_human_win) ... ok
+test_center_opening (test_minimax.TestMinimax.test_center_opening) ... ok
+test_choose_draw_over_loss (test_minimax.TestMinimax.test_choose_draw_over_loss) ... ok
+test_corner_opening (test_minimax.TestMinimax.test_corner_opening) ... ok
+test_full_board_draw (test_minimax.TestMinimax.test_full_board_draw) ... ok
+test_human_chooses_winning_reply (test_minimax.TestMinimax.test_human_chooses_winning_reply) ... ok
+test_human_win_score (test_minimax.TestMinimax.test_human_win_score) ... ok
+test_minimax_restores_board (test_minimax.TestMinimax.test_minimax_restores_board) ... ok
+test_no_move_after_win (test_minimax.TestMinimax.test_no_move_after_win) ... ok
+test_no_move_on_human_turn (test_minimax.TestMinimax.test_no_move_on_human_turn) ... ok
+test_prefer_faster_win (test_minimax.TestMinimax.test_prefer_faster_win) ... ok
+test_prevent_fork (test_minimax.TestMinimax.test_prevent_fork) ... ok
+test_take_immediate_win (test_minimax.TestMinimax.test_take_immediate_win) ... ok
+test_win_before_blocking (test_minimax.TestMinimax.test_win_before_blocking) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.808s
+
+OK

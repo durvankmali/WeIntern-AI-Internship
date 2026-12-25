@@ -1,0 +1,7 @@
+﻿Human (X) starts. AI (O) takes the first highest-scoring move.
+Unique board positions: 776
+Completed game sequences: 569
+AI wins: 386
+Draws: 183
+Human wins: 0
+PASS: No human wins, illegal AI moves or board changes during search.
