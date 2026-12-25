@@ -37,7 +37,7 @@ intelligence through hands-on implementation.
 
 | Week | Topic | Tasks | Completed | Status |
 |---|---|:---:|:---:|---|
-| [Week 01](./Week-01/) | Foundations of Artificial Intelligence | 3 | 1/3 | 🟡 In Progress |
+| [Week 01](./Week-01/) | Foundations of Artificial Intelligence | 3 | 2/3 | 🟡 In Progress |
 
 ## Project Index
 
@@ -46,10 +46,12 @@ intelligence through hands-on implementation.
 | Task | Project | Core Concepts | Status |
 |:---:|---|---|---|
 | 01 | [Neural Network from Scratch](./Week-01/Task-01-Neural-Network/) | Deep Learning, Backpropagation, Gradient Descent | 🟢 Completed |
-| 02 | [Rule-Based Chatbot](./Week-01/Task-02-Rule-Based-Chatbot/) | NLP, Regex, Intent Recognition | ⚪ Not Started |
+| 02 | [CampusConnect — Rule-Based Chatbot](./Week-01/Task-02-Rule-Based-Chatbot/) | NLP, Regex, Intent Recognition | 🟢 Completed |
 | 03 | [AI-Based Tic-Tac-Toe](./Week-01/Task-03-AI-Tic-Tac-Toe/) | Minimax, Recursion, Game Trees | ⚪ Not Started |
 
 **Task 01 results:** 96.62% MNIST test accuracy · 23 automated tests passed · [Project report](./Week-01/Task-01-Neural-Network/reports/Task-01-Neural-Network-Report.pdf)
+
+**Task 02 results:** 4 placement topics · 12 manual checks passed · [22 automated tests passed](./Week-01/Task-02-Rule-Based-Chatbot/outputs/test_results.txt) · [Sample conversations](./Week-01/Task-02-Rule-Based-Chatbot/outputs/sample_conversations.txt) · [Project report](./Week-01/Task-02-Rule-Based-Chatbot/reports/Task-02-Rule-Based-Chatbot-Report.pdf)
 
 ## Technical Stack
 
@@ -58,8 +60,9 @@ intelligence through hands-on implementation.
 | Programming | Python |
 | Numerical Computing | NumPy |
 | Data Visualization | Matplotlib |
-| Natural Language Processing | Regex, Text Preprocessing |
-| Artificial Intelligence | Neural Networks, Minimax |
+| Natural Language Processing | Regex, Text Preprocessing, Keyword Mapping |
+| Artificial Intelligence | Neural Networks, Rule-Based AI, Minimax |
+| Data Storage and Testing | JSON, unittest |
 | GUI Development | Tkinter |
 | Development Tools | VS Code, Jupyter Notebook |
 | Version Control | Git, GitHub |

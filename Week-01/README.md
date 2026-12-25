@@ -4,7 +4,7 @@
 
 ![Week](https://img.shields.io/badge/Week-01-blue?style=flat-square)
 ![Tasks](https://img.shields.io/badge/Tasks-3-purple?style=flat-square)
-![Progress](https://img.shields.io/badge/Completed-1%2F3-orange?style=flat-square)
+![Progress](https://img.shields.io/badge/Completed-2%2F3-orange?style=flat-square)
 
 ## Overview
 
@@ -20,7 +20,7 @@ intelligence through practical Python implementations.
 | Task | Project | AI Approach | Status |
 |:---:|---|---|---|
 | 01 | [Neural Network from Scratch](./Task-01-Neural-Network/) | Machine Learning | 🟢 Completed |
-| 02 | [Rule-Based Chatbot](./Task-02-Rule-Based-Chatbot/) | Rule-Based AI | ⚪ Not Started |
+| 02 | [CampusConnect — Rule-Based Chatbot](./Task-02-Rule-Based-Chatbot/) | Rule-Based AI | 🟢 Completed |
 | 03 | [AI-Based Tic-Tac-Toe](./Task-03-AI-Tic-Tac-Toe/) | Adversarial Search | ⚪ Not Started |
 
 ## Task 01 — Basic Neural Network from Scratch
@@ -58,21 +58,28 @@ The network correctly classified **9,662 of 10,000** unseen MNIST images. All 23
 
 ### Objective
 
-Develop a conversational chatbot capable of recognizing user
-intent and generating responses using predefined patterns.
+Build **CampusConnect**, a command-line chatbot that answers questions about placement eligibility, resume preparation, interviews and recruitment stages for a fictional campus drive.
 
 ### Key Concepts
 
-- Text preprocessing
-- Regular expressions
-- Intent recognition
-- Keyword mapping
-- Fallback responses
+- Text preprocessing and whole-word matching
+- Keyword mapping and regular expressions
+- Intent recognition and greeting priority
+- Clarification for overlapping topics
+- Fallback responses for unknown questions
 - JSON data handling
 
-**Technologies:** Python, Regex, JSON
+**Technologies:** Python 3.12, regular expressions, JSON, unittest
 
-[View Project →](./Task-02-Rule-Based-Chatbot/)
+### Results
+
+CampusConnect recognizes four placement topics plus greetings, help and farewells. For example, “Hi, CV tips?” returns resume advice, while “Resume and interview” prompts the student to choose one topic.
+
+| Placement Topics | Manual Checks Passed | Automated Tests Passed |
+|---:|---:|---:|
+| 4 | 12/12 | 22/22 |
+
+[View Project →](./Task-02-Rule-Based-Chatbot/) | [Sample Conversations](./Task-02-Rule-Based-Chatbot/outputs/sample_conversations.txt) | [Test Results](./Task-02-Rule-Based-Chatbot/outputs/test_results.txt) | [PDF Report](./Task-02-Rule-Based-Chatbot/reports/Task-02-Rule-Based-Chatbot-Report.pdf) | [Word Report](./Task-02-Rule-Based-Chatbot/reports/Task-02-Rule-Based-Chatbot-Report.docx)
 
 ---
 
@@ -123,13 +130,13 @@ selecting optimal moves using the Minimax algorithm.
 
 ### Task 02
 
-- [ ] Intent dataset preparation
-- [ ] Text preprocessing
-- [ ] Pattern matching
-- [ ] Response generation
-- [ ] Testing
-- [ ] Documentation
-- [ ] Project report
+- [x] Intent dataset preparation
+- [x] Text preprocessing
+- [x] Pattern matching
+- [x] Response generation
+- [x] Testing
+- [x] Documentation
+- [x] Project report
 
 ### Task 03
 
