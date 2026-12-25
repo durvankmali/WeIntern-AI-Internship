@@ -1,0 +1,2 @@
+best_epoch,test_loss,test_accuracy,correct,errors,macro_f1
+10,0.12153887003660202,0.9662,9662,338,0.9658459368041505
