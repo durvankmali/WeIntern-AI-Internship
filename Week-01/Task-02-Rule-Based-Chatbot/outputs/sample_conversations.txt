@@ -1,0 +1,37 @@
+Conversation 1
+CampusConnect - Placement Assistant
+Placement details are examples for a sample drive.
+Type 'help' for topics or 'exit' to quit.
+
+You: Hello
+CampusConnect: Hello! What would you like to know about placements? Type help for options.
+You: help
+CampusConnect: I cover eligibility, resumes, interviews and recruitment. Try 'How many rounds are there?' or type exit to quit.
+You: Am I eligible with 7.5 CGPA?
+CampusConnect: The sample drive is open to students with 6.5 CGPA or above and no active backlogs.
+You: How do I write a CV?
+CampusConnect: Include your contact details, education, skills and projects. For each project, mention what you built and which tools you used.
+You: How do I prepare for an HR round?
+CampusConnect: Practise a short introduction and explain one project in your own words. Be ready to discuss a problem you solved.
+You: How many rounds are there?
+CampusConnect: In our sample drive, you register first. Shortlisted students take an aptitude test, followed by a technical interview and an HR round.
+You: Bye
+CampusConnect: All the best for your placement drive. Goodbye!
+
+Conversation 2
+CampusConnect - Placement Assistant
+Placement details are examples for a sample drive.
+Type 'help' for topics or 'exit' to quit.
+
+You:   HI!!!   Tell me about CV
+CampusConnect: Start with your education and skills, then describe one or two projects. Add internship experience if you have any, and check that your project links work.
+You: Resume and interview
+CampusConnect: I found more than one topic. Could you ask about one at a time?
+You: Shipping
+CampusConnect: I'm not sure about that one. Type help to see the topics I cover.
+You: What is the weather today?
+CampusConnect: I'm not sure about that one. Type help to see the topics I cover.
+You:
+CampusConnect: Please enter a message.
+You: EXIT
+CampusConnect: All the best for your placement drive. Goodbye!

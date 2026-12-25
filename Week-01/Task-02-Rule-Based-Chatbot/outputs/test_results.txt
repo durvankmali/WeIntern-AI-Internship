@@ -1,0 +1,27 @@
+test_exit_inside_question (test_chatbot.TestChatbot.test_exit_inside_question) ... ok
+test_fallback_response (test_chatbot.TestChatbot.test_fallback_response) ... ok
+test_farewells (test_chatbot.TestChatbot.test_farewells) ... ok
+test_greetings (test_chatbot.TestChatbot.test_greetings) ... ok
+test_help_commands (test_chatbot.TestChatbot.test_help_commands) ... ok
+test_hi_inside_other_words (test_chatbot.TestChatbot.test_hi_inside_other_words) ... ok
+test_multiple_clues_for_one_topic (test_chatbot.TestChatbot.test_multiple_clues_for_one_topic) ... ok
+test_placement_topics (test_chatbot.TestChatbot.test_placement_topics) ... ok
+test_response_selection (test_chatbot.TestChatbot.test_response_selection) ... ok
+test_topic_before_greeting (test_chatbot.TestChatbot.test_topic_before_greeting) ... ok
+test_two_topics_need_clarification (test_chatbot.TestChatbot.test_two_topics_need_clarification) ... ok
+test_invalid_json (test_chatbot.TestDataset.test_invalid_json) ... ok
+test_invalid_rules (test_chatbot.TestDataset.test_invalid_rules) ... ok
+test_invalid_structure (test_chatbot.TestDataset.test_invalid_structure) ... ok
+test_missing_file (test_chatbot.TestDataset.test_missing_file) ... ok
+test_case_and_spaces (test_chatbot.TestPreprocessing.test_case_and_spaces) ... ok
+test_decimal_cgpa (test_chatbot.TestPreprocessing.test_decimal_cgpa) ... ok
+test_empty_input (test_chatbot.TestPreprocessing.test_empty_input) ... ok
+test_non_string_input (test_chatbot.TestPreprocessing.test_non_string_input) ... ok
+test_punctuation_between_words (test_chatbot.TestPreprocessing.test_punctuation_between_words) ... ok
+test_blank_input_then_exit (test_chatbot.TestTerminal.test_blank_input_then_exit) ... ok
+test_interrupted_input (test_chatbot.TestTerminal.test_interrupted_input) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.020s
+
+OK
