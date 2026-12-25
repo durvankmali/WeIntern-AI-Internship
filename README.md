@@ -37,7 +37,7 @@ intelligence through hands-on implementation.
 
 | Week | Topic | Tasks | Completed | Status |
 |---|---|:---:|:---:|---|
-| [Week 01](./Week-01/) | Foundations of Artificial Intelligence | 3 | 0/3 | 🟡 In Progress |
+| [Week 01](./Week-01/) | Foundations of Artificial Intelligence | 3 | 1/3 | 🟡 In Progress |
 
 ## Project Index
 
@@ -45,9 +45,11 @@ intelligence through hands-on implementation.
 
 | Task | Project | Core Concepts | Status |
 |:---:|---|---|---|
-| 01 | [Neural Network from Scratch](./Week-01/Task-01-Neural-Network/) | Deep Learning, Backpropagation, Gradient Descent | ⚪ Not Started |
+| 01 | [Neural Network from Scratch](./Week-01/Task-01-Neural-Network/) | Deep Learning, Backpropagation, Gradient Descent | 🟢 Completed |
 | 02 | [Rule-Based Chatbot](./Week-01/Task-02-Rule-Based-Chatbot/) | NLP, Regex, Intent Recognition | ⚪ Not Started |
 | 03 | [AI-Based Tic-Tac-Toe](./Week-01/Task-03-AI-Tic-Tac-Toe/) | Minimax, Recursion, Game Trees | ⚪ Not Started |
+
+**Task 01 results:** 96.62% MNIST test accuracy · 23 automated tests passed · [Project report](./Week-01/Task-01-Neural-Network/reports/Task-01-Neural-Network-Report.pdf)
 
 ## Technical Stack
 

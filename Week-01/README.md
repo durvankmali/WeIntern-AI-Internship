@@ -4,7 +4,7 @@
 
 ![Week](https://img.shields.io/badge/Week-01-blue?style=flat-square)
 ![Tasks](https://img.shields.io/badge/Tasks-3-purple?style=flat-square)
-![Progress](https://img.shields.io/badge/Completed-0%2F3-orange?style=flat-square)
+![Progress](https://img.shields.io/badge/Completed-1%2F3-orange?style=flat-square)
 
 ## Overview
 
@@ -19,7 +19,7 @@ intelligence through practical Python implementations.
 
 | Task | Project | AI Approach | Status |
 |:---:|---|---|---|
-| 01 | [Neural Network from Scratch](./Task-01-Neural-Network/) | Machine Learning | ⚪ Not Started |
+| 01 | [Neural Network from Scratch](./Task-01-Neural-Network/) | Machine Learning | 🟢 Completed |
 | 02 | [Rule-Based Chatbot](./Task-02-Rule-Based-Chatbot/) | Rule-Based AI | ⚪ Not Started |
 | 03 | [AI-Based Tic-Tac-Toe](./Task-03-AI-Tic-Tac-Toe/) | Adversarial Search | ⚪ Not Started |
 
@@ -42,7 +42,15 @@ digits using NumPy without machine learning frameworks.
 
 **Technologies:** Python, NumPy, Matplotlib
 
-[View Project →](./Task-01-Neural-Network/)
+### Results
+
+The network correctly classified **9,662 of 10,000** unseen MNIST images. All 23 automated tests passed, including numerical gradient checks.
+
+| Training Accuracy | Validation Accuracy | Test Accuracy | Macro F1 |
+|---:|---:|---:|---:|
+| 97.22% | 96.29% | **96.62%** | 0.9658 |
+
+[View Project →](./Task-01-Neural-Network/) | [Notebook](./Task-01-Neural-Network/notebooks/01_neural_network_from_scratch.ipynb) | [PDF Report](./Task-01-Neural-Network/reports/Task-01-Neural-Network-Report.pdf) | [Word Report](./Task-01-Neural-Network/reports/Task-01-Neural-Network-Report.docx)
 
 ---
 
@@ -105,13 +113,13 @@ selecting optimal moves using the Minimax algorithm.
 
 ### Task 01
 
-- [ ] Dataset preparation
-- [ ] Neural network implementation
-- [ ] Training and evaluation
-- [ ] Visualization
-- [ ] Testing
-- [ ] Documentation
-- [ ] Project report
+- [x] Dataset preparation
+- [x] Neural network implementation
+- [x] Training and evaluation
+- [x] Visualization
+- [x] Testing
+- [x] Documentation
+- [x] Project report
 
 ### Task 02
 
